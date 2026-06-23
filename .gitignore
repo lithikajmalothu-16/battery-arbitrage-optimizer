@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Secrets -- never commit your EIA key
+.env
+*.key
+
+# Cached / generated data (regenerate with the pipeline)
+eia_cache.csv
+*_test.csv
+*_schedule.csv
+backtest_daily.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
