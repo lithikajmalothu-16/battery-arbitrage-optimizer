@@ -7,7 +7,7 @@ selling it when it's expensive**. This project answers a concrete question:
 > arbitrage profit can a battery actually capture — and what does forecast
 > accuracy translate to in dollars?
 
-It combines two distinct pieces that most ML portfolio projects keep separate:
+Combines a ML model with a linear programming optimizer
 
 1. **A machine-learning price forecaster** (gradient-boosted trees) that
    predicts the next 24 hours of electricity prices.
