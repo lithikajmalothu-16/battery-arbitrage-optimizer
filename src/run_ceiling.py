@@ -54,4 +54,5 @@ print(f"Days with ~zero activity:  {(daily_profits < 1).sum()}")
 print()
 print(f"Total MWh charged (year):  {total_charged:,.0f}")
 print(f"Total MWh discharged:      {total_discharged:,.0f}")
-print(f"Implied avg cycles/day:    {total_discharged / 25 / n_days:.2f}")
+print(f"Implied avg cycles/day:    {total_discharged / bat.capacity / n_days:.2f}"
+      "  (full-equivalent: MWh discharged / capacity)")

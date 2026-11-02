@@ -1,5 +1,7 @@
 # Battery Storage Arbitrage Optimizer
 
+**▶ Live demo:** [LIVE_APP_URL](LIVE_APP_URL) — change the battery spec and re-run the full backtest in your browser.
+
 A grid-scale battery makes money by **buying electricity when it's cheap and
 selling it when it's expensive**. This project answers a concrete question:
 
@@ -33,7 +35,7 @@ Backtested on a 72-day held-out test set (day-ahead forecasting, no leakage):
 | Forecast-driven realized profit | $71,959 |
 | **Capture ratio** | **66.5% of theoretical max** |
 | Annualized realized profit (rough) | ~$365,000 |
-| Battery cycling | ~2.5 cycles/day (realistic for li-ion lifespan) |
+| Battery cycling | ~0.6 full-equivalent cycles/day (well within li-ion lifespan) |
 
 ![Cumulative profit](results/backtest_cumulative.png)
 
@@ -53,7 +55,7 @@ because the forecast gets the daily *shape* right, even when exact prices miss.
 1. **Degradation cost cuts naive arbitrage profit ~3x.** Modeling battery wear
    (~$25/MWh cycled, derived from build cost ÷ lifetime throughput) drops
    profit from $1.59M to $529K/year on the full dataset and cuts cycling from
-   a battery-destroying ~7/day to a realistic ~2.5/day. Ignoring degradation
+   ~1.7 to ~0.6 full-equivalent cycles/day. Ignoring degradation
    massively overstates returns.
 
 2. **Forecast error does not map one-to-one to profit loss.** A $5/MWh MAE
@@ -96,6 +98,9 @@ your predictions). Compare to the ceiling from optimizing on actual prices.
 
 ```bash
 pip install -r requirements.txt
+
+# Interactive dashboard (same pipeline, in the browser):
+streamlit run app.py
 
 # Run the whole pipeline on the built-in synthetic data (works anywhere):
 python src/run_pipeline.py
