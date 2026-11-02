@@ -1,6 +1,6 @@
 # Battery Storage Arbitrage Optimizer
 
-**▶ Live demo:** [LIVE_APP_URL](LIVE_APP_URL) — change the battery spec and re-run the full backtest in your browser.
+**▶ Live demo:** [LIVE_APP_URL](https://battery-arbitrage-lithika.streamlit.app/) — change the battery spec and re-run the full backtest in your browser.
 
 A grid-scale battery makes money by **buying electricity when it's cheap and
 selling it when it's expensive**. This project answers a concrete question:
